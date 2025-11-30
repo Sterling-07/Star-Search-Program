@@ -13,8 +13,15 @@ int main()
 {
 	double score, minScore, maxScore, total = 0, average = 0;
 
-	cout << "Please enter the performer's score number 1: ";
-	cin >> score;
+	do
+	{
+		cout << "Please enter the performer's score number 1: ";
+		cin >> score;
+		if (score < 0 || score > 10)
+		{
+			cout << "Please make sure the scores entered are greater than 0 and less than 10.\n";
+		}
+	} while (score < 0 || score > 10);
 
 	total += score;
 
@@ -32,8 +39,15 @@ void getScore(double &score, double &minScore, double &maxScore, double &total)
 {
 	for (int a = 2; a < 6; a++)
 	{
-		cout << "Please enter the performer's score number " << a << ": ";
-		cin >> score;
+		do
+		{
+			cout << "Please enter the performer's score number " << a << ": ";
+			cin >> score;
+			if (score < 0 || score > 10)
+			{
+				cout << "Please make sure the scores entered are greater than 0 and less than 10.\n";
+			}
+		} while (score < 0 || score > 10);
 
 		total += score;
 
